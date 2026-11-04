@@ -1,6 +1,6 @@
 # SOLID Shop
 
-A tiny Python checkout system that demonstrates the five SOLID principles in a single, easy-to-read file.
+A tiny Python checkout system demonstrating the five SOLID principles with each class organized into a package by responsibility.
 
 ## Requirements
 
@@ -10,7 +10,7 @@ A tiny Python checkout system that demonstrates the five SOLID principles in a s
 ## Run
 
 ```bash
-python3 solid_shop.py
+python3 -m src.main
 ```
 
 Expected output:
@@ -40,6 +40,14 @@ Order 3: no discount, card, then refund
 ```
 
 ## Structure
+
+| Package | Contents |
+|---|---|
+| `src/Dataclasses` | Item data model |
+| `src/Discount` | Discount abstraction and strategies |
+| `src/Interfaces` | Payment capability abstractions |
+| `src/Payment` | Card and cash payment implementations |
+| `src/Services` | Cart, receipt printing, and checkout orchestration |
 
 | Class | Role |
 |---|---|
