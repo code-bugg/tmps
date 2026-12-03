@@ -1,0 +1,15 @@
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/bin/Debug/net9.0/CoffeeShop
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/bin/Debug/net9.0/CoffeeShop.deps.json
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/bin/Debug/net9.0/CoffeeShop.runtimeconfig.json
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/bin/Debug/net9.0/CoffeeShop.dll
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/bin/Debug/net9.0/CoffeeShop.pdb
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.AssemblyInfoInputs.cache
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.AssemblyInfo.cs
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.csproj.CoreCompileInputs.cache
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.sourcelink.json
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.dll
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/refint/CoffeeShop.dll
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.pdb
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/CoffeeShop.genruntimeconfig.cache
+/home/lungus/Documents/cursuri/anul3/semestrul5/tmps/tmps/lab2/src/CoffeeShop/obj/Debug/net9.0/ref/CoffeeShop.dll

@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8BF0CBA8-1F4F-4E85-9EA5-795E020895AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeShop", "src\CoffeeShop\CoffeeShop.csproj", "{8FC06D30-B525-44E8-A5D1-5015AF342C41}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{4A32AF3D-7D72-4C1F-A8EF-BA130A994D5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeShop.Tests", "tests\CoffeeShop.Tests\CoffeeShop.Tests.csproj", "{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8FC06D30-B525-44E8-A5D1-5015AF342C41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FC06D30-B525-44E8-A5D1-5015AF342C41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FC06D30-B525-44E8-A5D1-5015AF342C41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FC06D30-B525-44E8-A5D1-5015AF342C41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8FC06D30-B525-44E8-A5D1-5015AF342C41} = {8BF0CBA8-1F4F-4E85-9EA5-795E020895AF}
+		{D9CF7FF2-A67C-4622-B57B-05A56E2B90E4} = {4A32AF3D-7D72-4C1F-A8EF-BA130A994D5E}
+	EndGlobalSection
+EndGlobal
